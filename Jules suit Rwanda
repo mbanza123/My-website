@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jules Suit Rwanda</title>
+
+    <!-- MOBILE RESPONSIVE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="container">
+
+        <!-- NAVBAR -->
+        <div class="navbar">
+
+            <div class="logo">
+                <img src="/storage/emulated/0/Download/images.jpeg" width="80" alt="logo">
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <img src="/storage/emulated/0/Download/images.jpeg" width="30" height="30" alt="icon">
+
+        </div>
+
+        <!-- HERO -->
+        <div class="row">
+
+            <div class="col-2">
+                <h1>Give your workout<br> A new style!</h1>
+
+                <p>
+                    Success isn’t always about greatness. It is about consistency. 
+                    Consistent hard work gains success. Greatness will come.
+                </p>
+
+                <a href="#" class="btn">Explore now &#8594;</a>
+            </div>
+
+            <div class="col-2">
+                <img src="/storage/emulated/0/Pictures/suit2.png" alt="suit">
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- CATEGORIES -->
+<div class="categories">
+    <div class="small-container">
+        <div class="row">
+
+            <div class="col-3">
+                <img src="/storage/emulated/0/Download/images.jpeg" alt="category">
+            </div>
+
+            <div class="col-3">
+                <img src="/storage/emulated/0/Pictures/suit2.png" alt="category">
+            </div>
+
+            <div class="col-3">
+                <img src="/storage/emulated/0/Pictures/suit1.png" alt="category">
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="small-container">
+
+    <h2 class="title">Featured Products</h2>
+
+    <div class="row">
+
+        <div class="col-4">
+            <img src="/storage/emulated/0/Pictures/suit3.png" alt="product">
+            <h4>Grey Wedding Suit</h4>
+
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+
+            <p>50,000 RWF</p>
+        </div>
+
+        <div class="col-4">
+            <img src="/storage/emulated/0/Pictures/suit2.png" alt="product">
+            <h4>Black Wedding Suit</h4>
+
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+            </div>
+
+            <p>55,000 RWF</p>
+        </div>
+
+        <div class="col-4">
+            <img src="/storage/emulated/0/Pictures/suit1.png" alt="product">
+            <h4>Blue Wedding Suit</h4>
+
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+
+            <p>60,000 RWF</p>
+        </div>
+
+    </div>
+
+    <h2 class="title">Latest products</h2>
+
+    <div class="row">
+
+        <div class="col-4">
+            <img src="/storage/emulated/0/Pictures/suit3.png" alt="product">
+            <h4>Grey Wedding Suit</h4>
+
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+
+            <p>50,000 RWF</p>
+        </div>
+
+        <div class="col-4">
+            <img src="/storage/emulated/0/Pictures/suit2.png" alt="product">
+            <h4>Black Wedding Suit</h4>
+
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+
+            <p>55,000 RWF</p>
+        </div>
+
+        <div class="col-4">
+            <img src="/storage/emulated/0/Pictures/suit1.png" alt="product">
+            <h4>Blue Wedding Suit</h4>
+
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+            </div>
+
+            <p>60,000 RWF</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- OFFER -->
+<div class="offer">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-2">
+                <img src="/storage/emulated/0/Pictures/suit1.png" class="offer-img">
+            </div>
+            <div class="col-2">
+                <p>
+                    We provide high-quality wedding suits in Rwanda, designed for comfort, style, and elegance. Dress your best for every special occasion with our modern collections.
+                </p>
+
+                <h1>
+                    Jules Suit Rwanda
+                    Best place for stylish wedding suits.
+                </h1>
+
+                <small>Quality • Style • Comfort</small><br>
+
+                <a href="" class="btn">Buy now &#8594;</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TESTIMONIAL -->
+<div class="testmonial">
+    <div class="small-container">
+        <div class="row">
+
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+                <p>We provide stylish and high-quality suits designed for comfort and confidence, perfect for weddings and special occasions.</p>
+
+                <div class="rating">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+
+                <img src="/storage/emulated/0/Download/images (2).jpeg">
+                <h3>Julius handson</h3>
+            </div>
+
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+                <p>We provide stylish and high-quality suits designed for comfort and confidence, perfect for weddings and special occasions.</p>
+
+                <div class="rating">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+
+                <img src="/storage/emulated/0/Download/images (1).jpeg">
+                <h3>Adam harry</h3>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+and css is 
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* NAVBAR */
+.navbar{
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+nav{
+  flex: 1;
+  text-align: right;
+}
+
+nav ul{
+  display: inline-block;
+  list-style-type: none;
+}
+
+nav ul li{
+  display: inline-block;
+  margin-right: 20px;
+}
+
+/* LINKS */
+a{
+  text-decoration: none;
+  color: dodgerblue;
+}
+
+p{
+  color: #555;
+}
+
+/* CONTAINERS */
+.container{
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 25px;
+}
+
+.small-container{
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 25px;
+}
+
+/* ROW */
+.row{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+/* HERO COLUMN */
+.col-2{
+  flex: 1;
+  min-width: 280px;
+  padding: 20px 0;
+}
+
+/* HERO IMAGE */
+.col-2 img{
+  width: 80%;
+  max-width: 300px;
+  margin-top: 30px;
+  display: block;
+}
+
+/* HERO TITLE */
+.col-2 h1{
+  font-size: 50px;
+  line-height: 60px;
+  margin: 25px 0;
+}
+
+/* BUTTON */
+.btn{
+  display: inline-block;
+  background-color: aqua;
+  color: black;
+  padding: 10px 25px;
+  margin: 30px 0;
+  border-radius: 30px;
+  transition: all 0.5s;
+}
+
+.btn:hover{
+  background-color: #563434;
+  color: white;
+}
+
+.btn:active{
+  transform: scale(0.95);
+}
+
+/* HEADER */
+.header{
+  background: radial-gradient(#fff,#ffd6d6);
+}
+
+.header .row{
+  margin-top: 70px;
+}
+
+/* CATEGORIES */
+.categories{
+  margin: 70px 0;
+}
+
+.col-3{
+  flex-basis: 30%;
+  min-width: 250px;
+  margin-bottom: 30px;
+}
+
+.col-3 img{
+  width: 100%;
+}
+
+/* PRODUCTS */
+.col-4{
+  flex-basis: 25%;
+  padding: 10px;
+  min-width: 200px;
+  margin-bottom: 50px;
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.col-4 img{
+  width: 100%;
+}
+
+/* TITLE */
+.title{
+  text-align: center;
+  margin: 0 auto 80px;
+  position: relative;
+  line-height: 60px;
+  color: #555;
+}
+
+.title::after{
+  content: '';
+  background: #ff523b;
+  width: 80px;
+  height: 5px;
+  border-radius: 5px;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* TEXT */
+h4{
+  color: #555;
+  font-weight: normal;
+}
+
+.col-4 p{
+  font-size: 14px;
+}
+
+/* RATING */
+.rating .fa{
+  color: teal;
+}
+
+/* ANIMATIONS */
+.col-4:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.col-4:active{
+  transform: translateY(-5px);
+}
+
+/* OFFER */
+.offer{
+  background: radial-gradient(#fff,#ffd6d6);
+  margin-top: 80px;
+  padding: 30px;
+}
+
+small{
+  color: #555;
+}
+
+/* TESTIMONIAL */
+.testmonial{
+  padding-top: 100px;
+}
+
+.testmonial .col-3{
+  text-align: center;
+  padding: 10px 20px;
+  box-shadow: 0 0 20px 0px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.5s;
+}
+
+.testmonial .col-3 img{
+  width: 50px;
+  margin-top: 20px;
+  border-radius: 50%;
+}
+
+.testmonial .col-3:hover{
+  transform: translateY(-10px);
+}
+
+/* QUOTE ICON */
+.fa-quote-left{
+  font-size: 25px;
+  color: aqua;
+}
+
+/* TESTIMONIAL TEXT */
+.testmonial .col-3 p{
+  font-weight: 600;
+  color: #555;
+  font-size: 16px;
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+  .row{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .col-2 h1{
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .col-2 img{
+    margin-top: 20px;
+    width: 70%;
+  }
+}
+
+
+
